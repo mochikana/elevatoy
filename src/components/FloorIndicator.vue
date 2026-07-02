@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { FLOORS } from '../consts/floor';
+import { FLOORS } from '../consts/config';
 
 const props = defineProps<{
   currentFloor: number

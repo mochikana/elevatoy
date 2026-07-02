@@ -1,5 +1,5 @@
 <script setup lang="ts">
-  import { FLOORS } from './consts/floor';
+  import { FLOORS } from './consts/config';
   import FloorButton from './components/FloorButton.vue';
   import FloorIndicator from './components/FloorIndicator.vue';
   import DirectionIndicator from './components/DirectionIndicator.vue';

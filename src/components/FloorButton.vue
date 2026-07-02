@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Floor } from '../consts/floor';
+import type { Floor } from '../consts/config';
 
 defineProps<{
   floor: Floor
